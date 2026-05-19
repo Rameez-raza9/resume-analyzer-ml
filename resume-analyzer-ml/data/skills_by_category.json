@@ -1,0 +1,40 @@
+{
+  "Data Science": [
+    "python", "pandas", "numpy", "scikit-learn", "machine learning", "sql",
+    "tensorflow", "pytorch", "deep learning", "nlp", "data visualization",
+    "matplotlib", "seaborn", "jupyter", "statistics", "aws", "spark", "etl"
+  ],
+  "Web Developer": [
+    "javascript", "html", "css", "react", "node.js", "express", "mongodb",
+    "rest api", "git", "typescript", "vue", "angular", "docker", "postgresql",
+    "responsive design", "bootstrap", "tailwind", "graphql"
+  ],
+  "HR": [
+    "recruitment", "talent acquisition", "onboarding", "hris", "payroll",
+    "employee relations", "performance management", "compliance", "interviewing",
+    "linkedin", "workday", "benefits", "training", "diversity"
+  ],
+  "Advocate": [
+    "litigation", "contract law", "legal research", "negotiation", "compliance",
+    "corporate law", "intellectual property", "trial", "mediation", "drafting",
+    "westlaw", "lexisnexis", "due diligence"
+  ],
+  "Sales": [
+    "b2b", "crm", "salesforce", "pipeline", "negotiation", "prospecting",
+    "quota", "account management", "cold calling", "saas", "forecasting",
+    "hubspot", "closing", "customer relationship"
+  ],
+  "Mechanical Engineer": [
+    "cad", "solidworks", "autocad", "ansys", "fea", "manufacturing", "hvac",
+    "thermodynamics", "cnc", "six sigma", "lean", "gd&t", "mechanical design"
+  ],
+  "Arts": [
+    "photoshop", "illustrator", "indesign", "branding", "typography", "ui design",
+    "graphic design", "adobe", "creative direction", "figma", "logo design",
+    "motion graphics", "after effects"
+  ],
+  "_common": [
+    "communication", "leadership", "teamwork", "problem solving", "project management",
+    "microsoft office", "excel", "powerpoint", "agile", "scrum"
+  ]
+}

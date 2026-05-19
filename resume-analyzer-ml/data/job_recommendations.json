@@ -1,0 +1,51 @@
+{
+  "Data Science": [
+    "Data Scientist",
+    "Machine Learning Engineer",
+    "Data Analyst",
+    "AI Engineer",
+    "Business Intelligence Analyst"
+  ],
+  "Web Developer": [
+    "Full Stack Developer",
+    "Frontend Developer",
+    "Backend Developer",
+    "Software Engineer",
+    "DevOps Engineer"
+  ],
+  "HR": [
+    "HR Manager",
+    "Talent Acquisition Specialist",
+    "Recruiter",
+    "HR Business Partner",
+    "People Operations Coordinator"
+  ],
+  "Advocate": [
+    "Corporate Lawyer",
+    "Litigation Attorney",
+    "Legal Counsel",
+    "Compliance Officer",
+    "Contract Manager"
+  ],
+  "Sales": [
+    "Sales Executive",
+    "Account Manager",
+    "Business Development Representative",
+    "Regional Sales Manager",
+    "Inside Sales Representative"
+  ],
+  "Mechanical Engineer": [
+    "Mechanical Design Engineer",
+    "Manufacturing Engineer",
+    "HVAC Engineer",
+    "Product Development Engineer",
+    "Quality Engineer"
+  ],
+  "Arts": [
+    "Graphic Designer",
+    "UI/UX Designer",
+    "Creative Director",
+    "Visual Designer",
+    "Brand Designer"
+  ]
+}
